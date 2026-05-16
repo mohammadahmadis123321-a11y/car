@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>categroy</title>
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-[#F6F7F9]">
+    <nav class="flex justify-between items-center px-6 mb-6 mx-auto pt-4 bg-white  py-5">
+        <!-- left -->
+        <div class="flex items-center gap-4 w-full sm:w-auto">
+            <!-- logo -->
+            <h1 class="text-2xl sm:text-3xl text-[#3563E9]">
+                MORENT
+            </h1>
+
+            <!-- search -->
+            <div
+                class="hidden sm:flex items-center border border-[#C3D4E966] rounded-2xl py-2 px-3 gap-3 w-full max-w-md">
+                <i class="fa-solid fa-magnifying-glass text-[#596780]"></i>
+                <input type="text" placeholder="Search something here"
+                    class="outline-none text-[#596780] w-full text-sm sm:text-base">
+
+                <i class="fa-solid fa-sliders text-[#596780]"></i>
+            </div>
+        </div>
+
+        <!-- right -->
+        <div class="hidden sm:flex items-center gap-3 md:gap-4">
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+
+            <img src="../images/Profil (1).png" alt="" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full object-cover">
+        </div>
+
+    </nav>
+
+    <!-- <section></section> -->
+    <section class="grid grid-cols-12 bg-[#F6F7F9] ">
+        <!-- <aside></aside> -->
+        <aside class="hidden  rounded-xl md:block col-span-3 bg-white px-4 ">
+            <h3>
+                TYPE
+            </h3>
+            <div class="space-y-2 text-sm">
+                <label class="flex gap-2"><input type="checkbox" checked> Sport</label>
+                <label class="flex gap-2"><input type="checkbox" checked> SUV</label>
+                <label class="flex gap-2"><input type="checkbox"> MPV</label>
+                <label class="flex gap-2"><input type="checkbox"> Sedan</label>
+                <label class="flex gap-2"><input type="checkbox"> Coupe</label>
+                <label class="flex gap-2"><input type="checkbox"> Hatchback</label>
+            </div>
+
+            <h3 class="font-semibold text-gray-700 mt-6 mb-3">CAPACITY</h3>
+            <div class="space-y-2 text-sm">
+                <label class="flex gap-2"><input type="checkbox" checked> 2 Person</label>
+                <label class="flex gap-2"><input type="checkbox"> 4 Person</label>
+                <label class="flex gap-2"><input type="checkbox"> 6 Person</label>
+                <label class="flex gap-2"><input type="checkbox"> 8+ Person</label>
+            </div>
+
+            <h3 class="font-semibold text-gray-700 mt-6 mb-3">PRICE</h3>
+            <input type="range" class="w-full">
+            <p class="text-sm text-gray-400 mt-1">Max. $100.00</p>
+
+        </aside>
+
+        <!-- main  -->
+        <!-- cards -->
+        <div class="grid gap-5 col-span-12 grid-cols-1 sm:col-span-9 md:grid-cols-2 xl:grid-cols-3 ">
+            <!-- card  -->
+            <div class="bg-white rounded-2xl  mx-auto p-6  shadow-sm w-[80%] sm:max-w-[full]">
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Koenigsegg</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (9).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>90L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>2 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $99.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="../pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Nissan GT - R</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (10).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>70L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>10 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $110.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Rolls-Royce</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (11).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>90L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>20 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $90.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">All New Rush</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">SUV</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (12).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>70L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>2 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $80.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">CR - V</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">SUV</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (13).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>70L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>4 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $77.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">All New Terios</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">SUV</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (14).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>60L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>2 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $78.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">CR - V</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">SUV</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <img src="../images/Car (13).png" alt="car" class="w-full object-contain">
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>70L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>4 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $77.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Koenigsegg</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <img src="../images/Car (9).png" alt="car" class="w-full object-contain">
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>90L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>2 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $99.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Nissan GT - R</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (10).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>70L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>10 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $110.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- card  -->
+            <div class="bg-white rounded-2xl mx-auto p-6 w-[80%] sm:max-w-[full] shadow-sm">
+                <!-- Header -->
+                <div class="flex justify-between items-start">
+                    <div>
+                        <a href="pages/product-details.html">
+                            <h2 class="text-xl font-bold text-gray-800">Rolls-Royce</h2>
+                        </a>
+                        <p class="text-gray-400 text-sm">Sport</p>
+                    </div>
+                    <i class="fa-solid fa-heart text-red-500 text-xl"></i>
+                </div>
+
+                <!-- Image -->
+                <div class="my-6">
+                    <a href="pages/product-details.html">
+                        <img src="../images/Car (11).png" alt="car" class="w-full object-contain">
+                    </a>
+                </div>
+
+                <!-- Specs -->
+                <div class="flex justify-between text-gray-400 text-sm mb-6">
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gas-pump"></i>
+                        <span>90L</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-gear"></i>
+                        <span>Manual</span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <i class="fa-solid fa-user-group"></i>
+                        <span>20 People</span>
+                    </div>
+
+                </div>
+
+                <!-- Price + Button -->
+                <div class="flex justify-between items-center">
+                    <p class="text-xl font-bold text-gray-800">
+                        $90.00 <span class="text-gray-400 text-sm font-normal">/ day</span>
+                    </p>
+
+                    <a href="pages/payment .html"
+                        class="bg-blue-600 text-white px-4 py-2 rounded-xl hover:bg-blue-700 transition">
+                        Rent Now
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <div class="bg-[#F6F7F9] mt-5 mb-10 flex justify-center">
+        <a href="pages/categroy.html" class="p-3  bg-[#3563E9] m-5 text-white rounded-md ">Show more car</a>
+    </div>
+
+    <!-- page-lst  -->
+    <div class="page-lst    p-10 bg-white sm:flex justify-between  ">
+        <div class="page-lst-left  mb-6  ">
+            <h1 class=" text-blue-500 text-3xl pb-4  sm:pb-5">MORENT</h1>
+            <p class=" text-[#13131399] w-[292px]  ">
+                Our vision is to provide convenience and help increase your sales business.
+            </p>
+
+        </div>
+        <!-- page-lst-right  -->
+        <div class="page-lst-right    gap-10 col-span-1 grid sm: grid-cols-2 md:grid-cols-3">
+
+            <div class="text-[#13131399]">
+                <h1>About</h1>
+                <p>How it works</p>
+                <p>Featured</p>
+                <p>Partenership</p>
+                <p>Bussiness Relation</p>
+            </div>
+
+            <div class="text-[#13131399]">
+                <h1>Community</h1>
+                <p>Events</p>
+                <p>Blog</p>
+                <p>Podcast</p>
+                <p>Invite a friend</p>
+            </div>
+
+            <div class="text-[#13131399]">
+                <h1>Socials</h1>
+                <p>Discord</p>
+                <p>Instagram</p>
+                <p>Twitter</p>
+                <p>Facebook</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class=" w-[95%] h-[1px] bg-gray-200  mx-auto"></div>
+
+    <div class="  m-10 sm:flex flex-col-reverse md:flex flex-row-reverse justify-between">
+        <div class="my-2">
+            <span>©2022 MORENT. All rights reserved</span>
+        </div>
+
+        <div>
+            <span class="pr-6">Privacy & Policy</span>
+            <span>Terms & Condition</span>
+        </div>
+    </div>
+
+
+
+</body>
+
+</html>

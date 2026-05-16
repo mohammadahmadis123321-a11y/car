@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment</title>
+    <link rel="stylesheet" href="../src/output.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-[#F6F7F9]">
+    <nav class="flex justify-between items-center px-6 mb-6 mx-auto pt-4 bg-white  py-5">
+        <!-- left -->
+        <div class="flex items-center gap-4 w-full sm:w-auto">
+            <!-- logo -->
+            <h1 class="text-2xl sm:text-3xl text-[#3563E9]">
+                MORENT
+            </h1>
+
+            <!-- search -->
+            <div
+                class="hidden sm:flex items-center border border-[#C3D4E966] rounded-2xl py-2 px-3 gap-3 w-full max-w-md">
+                <i class="fa-solid fa-magnifying-glass text-[#596780]"></i>
+                <input type="text" placeholder="Search something here"
+                    class="outline-none text-[#596780] w-full text-sm sm:text-base">
+
+                <i class="fa-solid fa-sliders text-[#596780]"></i>
+            </div>
+        </div>
+
+        <!-- right -->
+        <div class="hidden sm:flex items-center gap-3 md:gap-4">
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-heart"></i>
+            </div>
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-bell"></i>
+            </div>
+
+            <div
+                class="w-9 h-9 sm:w-11 sm:h-11 flex items-center justify-center text-[#596780] rounded-full border border-[#C3D4E966]">
+                <i class="fa-solid fa-gear"></i>
+            </div>
+
+            <img src="../images/Profil (1).png" alt="" class="w-9 h-9 sm:w-11 sm:h-11 rounded-full object-cover">
+        </div>
+
+    </nav>
+
+    <!-- main -->
+    <section class="grid grid-cols-12 pr-5">
+        <!-- forms -->
+        <section class=" col-span-12 md:col-span-9 px-5">
+            <!-- Billing Info -->
+            <div class=" bg-white border-transparent p-8 rounded-md shadow-sm border">
+                <!-- Header -->
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-2xl font-semibold text-gray-800">Billing Info</h2>
+                        <p class="text-sm text-gray-400">Please enter your billing info</p>
+                    </div>
+                    <span class="text-sm  text-gray-400">Step 1 of 4</span>
+                </div>
+
+                <!-- Form -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- Name -->
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Name</label>
+                        <input type="text" placeholder="Your name" class="w-full px-4 py-3 bg-gray-100 rounded-">
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Phone Number</label>
+                        <input type="text" placeholder="Phone number" class="w-full px-4 py-3 bg-gray-100 rounded-lg ">
+                    </div>
+
+                    <!-- Address -->
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Address</label>
+                        <input type="text" placeholder="Address" class="w-full px-4 py-3 bg-gray-100 rounded-lg ">
+                    </div>
+
+                    <!-- Town / City -->
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Town / City</label>
+                        <input type="text" placeholder="Town or city" class="w-full px-4 py-3 bg-gray-100 rounded-lg ">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rental Info -->
+            <div class="rounded-md bg-white my-5 p-5">
+
+                <!-- header -->
+                <div class="flex justify-between items-center ">
+                    <div>
+                        <h1 class="text-xl font-semibold">Rental Info</h1>
+                        <h1 class="text-[#90A3BF]">Please select your rental date</h1>
+                    </div>
+
+                    <div>
+                        <h1 class="text-[#90A3BF]">
+                            Step 2 of 4
+                        </h1>
+                    </div>
+                </div>
+
+                <h1 class="text-xl font-medium py-3">Pick - Up</h1>
+                <!-- Pick - Up -->
+                <div class="grid gap-5 grid-cols-1 md:grid-cols-2">
+                    <!-- Locations -->
+                    <div class="">
+                        <label for="" class="text-xl font-medium">Locations</label>
+                        <input type="search" placeholder="Select your city"
+                            class="text-[#90A3BF] bg-[#F6F7F9] w-full p-4 rounded-xl my-4">
+                    </div>
+
+                    <!-- Date -->
+                    <div>
+                        <label for="" class="text-xl font-medium">Date</label>
+                        <input type="search" placeholder="Select your date"
+                            class="text-[#90A3BF] bg-[#F6F7F9]  w-full p-4 rounded-xl my-4">
+                    </div>
+
+                    <!-- Time -->
+                    <div>
+                        <label for="" class="text-xl font-medium">Time</label>
+                        <input type="search" placeholder="Select your time"
+                            class="text-[#90A3BF] bg-[#F6F7F9]  w-full p-4 rounded-xl my-4">
+                    </div>
+                </div>
+
+                <h1 class="text-xl font-medium py-3">Drop - Off</h1>
+                <!-- Drop - Off -->
+                <div class="grid gap-5 grid-cols-1 md:grid-cols-2">
+                    <!-- Locations -->
+                    <div class="">
+                        <label for="" class="text-xl font-medium">Locations</label>
+                        <input type="search" placeholder="Select your city"
+                            class="text-[#90A3BF] bg-[#F6F7F9] w-full p-4 rounded-xl my-4">
+                    </div>
+
+                    <!-- Date -->
+                    <div>
+                        <label for="" class="text-xl font-medium">Date</label>
+                        <input type="search" placeholder="Select your date"
+                            class="text-[#90A3BF] bg-[#F6F7F9]  w-full p-4 rounded-xl my-4">
+                    </div>
+
+                    <!-- Time -->
+                    <div>
+                        <label for="" class="text-xl font-medium">Time</label>
+                        <input type="search" placeholder="Select your time"
+                            class="text-[#90A3BF] bg-[#F6F7F9]  w-full p-4 rounded-xl my-4">
+                    </div>
+                </div>
+
+
+
+
+            </div>
+
+            <!-- Payment Method -->
+            <div class="bg-white p-5 rounded-t-xl rounded-b-xl">
+                <div class="flex justify-between items-center mb-5">
+                    <div>
+                        <h1 class="text-xl font-medium">Payment Method</h1>
+                        <h1 class="text-[#90A3BF]">Please enter your payment method </h1>
+                    </div>
+                    <span class="text-[#90A3BF]">Step 3 of 4</span>
+                </div>
+
+                <!-- Credit Card -->
+                <div class="bg-[#F6F7F9] rounded-t-xl  p-5 grid grid-cols-1 md:grid-cols-2 ">
+                    <span class="text-xl font-medium">Credit Card</span>
+                    <!-- log -->
+                    <svg class="ml-auto" width="92" height="20" viewBox="0 0 92 20" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_44_16435)">
+                            <g clip-path="url(#clip1_44_16435)">
+                                <path d="M20.7995 17.7692H16.9111L19.3432 2.28076H23.2313L20.7995 17.7692Z"
+                                    fill="#00579F" />
+                                <path
+                                    d="M34.8949 2.6594C34.1279 2.34602 32.9115 2 31.4074 2C27.5675 2 24.8635 4.10895 24.8469 7.12412C24.815 9.3487 26.7829 10.5843 28.2547 11.326C29.7591 12.084 30.2704 12.5787 30.2704 13.2543C30.2551 14.2919 29.0548 14.7702 27.9354 14.7702C26.383 14.7702 25.5512 14.5236 24.2871 13.9464L23.7751 13.6989L23.231 17.1757C24.1429 17.6036 25.8231 17.9834 27.5675 18C31.6474 18 34.3036 15.9237 34.335 12.7105C34.3506 10.9474 33.3115 9.59639 31.0712 8.49242C29.7112 7.78374 28.8784 7.30589 28.8784 6.58079C28.8943 5.9216 29.5828 5.24643 31.118 5.24643C32.3821 5.21336 33.3108 5.52631 34.0144 5.83948L34.3661 6.00394L34.8949 2.6594Z"
+                                    fill="#00579F" />
+                                <path
+                                    d="M40.0637 12.2822C40.384 11.3924 41.6161 7.94865 41.6161 7.94865C41.6 7.98172 41.9357 7.04243 42.1277 6.46581L42.3995 7.80039C42.3995 7.80039 43.1358 11.5078 43.2957 12.2822C42.688 12.2822 40.8318 12.2822 40.0637 12.2822ZM44.8634 2.28076H41.8558C40.9283 2.28076 40.2236 2.56064 39.8235 3.56584L34.0479 17.769H38.1278C38.1278 17.769 38.7995 15.8573 38.9438 15.4456C39.3914 15.4456 43.3603 15.4456 43.9361 15.4456C44.0478 15.9894 44.4001 17.769 44.4001 17.769H48.0003L44.8634 2.28076Z"
+                                    fill="#00579F" />
+                                <path
+                                    d="M13.6634 2.28076L9.85548 12.8424L9.43936 10.7004C8.73535 8.22875 6.52742 5.54339 4.06348 4.20816L7.55143 17.7528H11.6632L17.775 2.28076H13.6634Z"
+                                    fill="#00579F" />
+                                <path
+                                    d="M6.31995 2.28076H0.0640009L0 2.5937C4.88003 3.879 8.11199 6.97717 9.43985 10.701L8.07988 3.5827C7.85598 2.59349 7.16792 2.31339 6.31995 2.28076Z"
+                                    fill="#F4A622" />
+                            </g>
+                            <path d="M80.3255 2.13892H71.6733V17.8611H80.3255V2.13892Z" fill="#FF5F00" />
+                            <path
+                                d="M72.2229 9.99998C72.2229 6.80554 73.7062 3.9722 75.9859 2.13887C74.3104 0.805537 72.1955 -1.90735e-05 69.8882 -1.90735e-05C64.4222 -1.90735e-05 60 4.4722 60 9.99998C60 15.5278 64.4222 20 69.8882 20C72.1955 20 74.3104 19.1944 75.9859 17.8611C73.7062 16.0555 72.2229 13.1944 72.2229 9.99998Z"
+                                fill="#EB001B" />
+                            <path
+                                d="M92.0001 10C92.0001 15.5278 87.5779 20 82.1119 20C79.8046 20 77.6897 19.1944 76.0142 17.8611C78.3214 16.0278 79.7772 13.1944 79.7772 10C79.7772 6.80556 78.2939 3.97222 76.0142 2.13889C77.6897 0.805556 79.8046 0 82.1119 0C87.5779 0 92.0001 4.5 92.0001 10Z"
+                                fill="#F79E1B" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_44_16435">
+                                <rect width="92" height="20" fill="white" />
+                            </clipPath>
+                            <clipPath id="clip1_44_16435">
+                                <rect width="48" height="16" fill="white" transform="translate(0 2.00001)" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+                </div>
+
+                <!-- Card Number -->
+                <div class=" bg-[#F6F7F9] pb-8  rounded-b-xl gap-5 px-5 grid grid-cols-1 md:grid-cols-2">
+                    <!-- Card Number -->
+                    <div class="">
+                        <label for="" class="font-medium ">Card Number</label>
+                        <input type="search" placeholder="Card number" class="w-full bg-white rounded-xl p-3 my-2">
+                    </div>
+
+                    <!-- Expration Date -->
+                    <div>
+                        <label for="" class="font-medium ">Expration Date</label>
+                        <input type="search" placeholder="DD / MM / YY" class="w-full bg-white rounded-xl p-3 my-2">
+                    </div>
+
+                    <!-- Card Holder -->
+                    <div>
+                        <label for="" class="font-medium ">Card Holder</label>
+                        <input type="search" placeholder="Card holder" class="w-full bg-white rounded-xl p-3 my-2">
+                    </div>
+
+                    <!--CVC  -->
+                    <div>
+                        <label for="" class="font-medium ">CVC</label>
+                        <input type="search" placeholder="CVC" class="w-full bg-white rounded-xl p-3 my-2">
+                    </div>
+                </div>
+
+                <!-- pay -->
+                <div class="bg-white mt-5 ">
+                    <!-- paypal -->
+                    <div class="flex justify-between items-center bg-[#F6F7F9] p-5 rounded-xl">
+                        <div>
+                            <i class="fa-regular fa-circle  text-[#90A3BF]"></i>
+                            <span class="font-medium pl-2">PayPal</span>
+                        </div>
+                        <div>
+                            <img src="../images/PayPal.png" alt="">
+                        </div>
+                    </div>
+
+                    <!-- Bitcoin -->
+                    <div class="flex justify-between items-center bg-[#F6F7F9] p-5 rounded-xl mt-5">
+                        <div>
+                            <i class="fa-regular fa-circle  text-[#90A3BF]"></i>
+                            <span class="font-medium pl-2">Bitcoin</span>
+                        </div>
+                        <div>
+                            <img src="../images/Bitcoin.png" alt="">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Confirmation -->
+                <div class="flex justify-between my-5">
+                    <div class="">
+                        <h1 class="text-xl font-bold">Confirmation</h1>
+                        <p class="text-[#90A3BF] text-sm">
+                            We are getting to the end. Just few clicks and your rental is ready!
+                        </p>
+                    </div>
+                    <span class="text-[#90A3BF]">
+                        Step 4 of 4
+                    </span>
+                </div>
+
+                <!-- chose -->
+                <section class=" ">
+                    <div class="flex gap-3 bg-[#F6F7F9] rounded-xl p-3">
+                        <input type="checkbox" class="accent-green-500">
+                        <p>
+                            I agree with sending an Marketing and newsletter emails. No spam, promissed!
+                        </p>
+                    </div>
+                    <div class="flex gap-3 bg-[#F6F7F9] rounded-xl p-3 my-5">
+                        <input type="checkbox" class="accent-green-500">
+                        <p>
+                            I agree with our terms and conditions and privacy policy.
+                        </p>
+                    </div>
+                    <button class="bg-[#3563E9] text-white p-3.5 rounded-lg">
+                        Rent Now
+                    </button>
+                    <svg class="my-3" width="30" height="31" viewBox="0 0 30 31" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M23.678 5.20946C22.7835 5.26058 21.8862 5.1888 21.0113 4.99613C19.9559 4.63473 18.9688 4.09836 18.0913 3.40946C17.3406 2.87731 16.6278 2.29369 15.958 1.6628C15.674 1.39754 15.2999 1.25 14.9113 1.25C14.5227 1.25 14.1486 1.39754 13.8646 1.6628C13.2126 2.27374 12.5271 2.84796 11.8113 3.3828C10.9284 4.08075 9.9376 4.63018 8.87795 5.00946C7.88134 5.23465 6.85755 5.31547 5.83795 5.24946C5.00309 5.21489 4.17074 5.13477 3.34462 5.00946C3.14275 4.97954 2.93691 4.99057 2.7394 5.0419C2.54188 5.09323 2.35672 5.18381 2.19496 5.30824C2.03321 5.43267 1.89816 5.5884 1.79788 5.76614C1.6976 5.94389 1.63414 6.14 1.61129 6.3428C1.54462 6.9828 1.37129 8.64946 1.29129 10.5028C1.17917 12.3545 1.29561 14.2129 1.63795 16.0361C2.60334 19.0568 4.37888 21.7547 6.77129 23.8361C8.67287 25.6298 10.7348 27.2455 12.9313 28.6628C13.5199 29.067 14.2172 29.2833 14.9313 29.2833C15.6453 29.2833 16.3426 29.067 16.9313 28.6628C19.0113 27.2085 20.9568 25.5708 22.7446 23.7695C24.997 21.6728 26.665 19.026 27.5846 16.0895"
+                            stroke="#1A202C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                        <path
+                            d="M13.2915 13.9161L17.1048 17.7294C17.1286 17.7553 17.1574 17.7759 17.1895 17.79C17.2217 17.8042 17.2564 17.8115 17.2915 17.8115C17.3266 17.8115 17.3613 17.8042 17.3935 17.79C17.4256 17.7759 17.4544 17.7553 17.4782 17.7294L27.9582 7.24939"
+                            stroke="#3563E9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <h1>All your data are safe</h1>
+                    <p class="mt--[2px] text-[#90A3BF]">
+                        We are using the most advanced security to provide you the best experience ever.
+                    </p>
+
+                </section>
+        </section>
+        <!-- card -->
+        <div class="p-5 max-h-[560px] bg-white h-auto rounded-md hidden md:col-span-3 md:block">
+            <!-- header  -->
+            <div>
+                <h1 class="text-2xl">Rental Summary</h1>
+                <p class="text-[#90A3BF]">
+                    Prices may change depending on the length of the rental and the price of your rental car.
+                </p>
+            </div>
+
+            <!-- Nissan GT - R -->
+            <div class="flex items-center my-7">
+                <div class="bg-[#3563E9] py-8 px-2 rounded-xl w-[50%]">
+                    <img src="../images/car (15).png" alt="">
+                </div>
+                <div class=" ml-5 w-[50%]">
+                    <p>Nissan GT - R</p>
+                    <i class="fa-solid fa-star text-[12px] text-amber-400"></i>
+                    <i class="fa-solid fa-star text-[12px] text-amber-400"></i>
+                    <i class="fa-solid fa-star text-[12px] text-amber-400"></i>
+                    <i class="fa-solid fa-star text-[12px] text-amber-400"></i>
+                    <i class="fa-solid fa-star text-[12px] text-[#90A3BF]"></i>
+                    <span class=" text-[12px]">440+ Reviewer</span>
+                </div>
+            </div>
+
+            <div class="w-full h-[1px] bg-[#C3D4E966]"></div>
+
+            <!-- price -->
+            <div class="my-5">
+                <div class="flex justify-between gap-5 mb-3">
+                    <h1 class="text-[#90A3BF]">Subtotal</h1>
+                    <h1>$80.00</h1>
+                </div>
+                <div class="flex justify-between gap-5 ">
+                    <h1 class="text-[#90A3BF]">Tax</h1>
+                    <h1>$0</h1>
+                </div>
+            </div>
+            <!-- Apply now -->
+            <div class="w-[100%] bg-[#F6F7F9] rounded-2xl flex justify-between items-center p-5 mb-5">
+                <h1 class="text-[#90A3BF] text-[12px]">Apply promo code</h1>
+                <h1 class=" text-[12px]">Apply now</h1>
+            </div>
+            <!-- price-description-->
+            <div class="flex justify-between">
+                <div>
+                    <h1 class="text-xl">Total Rental Price</h1>
+                    <p class="text-[#90A3BF] text-sm">Overall price and includes rental discount</p>
+                </div>
+                <div class="font-bold  text-2xl">
+                    $80.00
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- page-lst  -->
+    <div class="page-lst    p-10 bg-[#F6F7F9] sm:flex justify-between  ">
+        <div class="page-lst-left  mb-6  ">
+            <h1 class=" text-blue-500 text-3xl pb-4  sm:pb-5">MORENT</h1>
+            <p class=" text-[#13131399] w-[292px]  ">
+                Our vision is to provide convenience and help increase your sales business.
+            </p>
+
+        </div>
+        <!-- page-lst-right  -->
+        <div class="page-lst-right    gap-10 col-span-1 grid sm: grid-cols-2 md:grid-cols-3">
+
+            <div class="text-[#13131399]">
+                <h1>About</h1>
+                <p>How it works</p>
+                <p>Featured</p>
+                <p>Partenership</p>
+                <p>Bussiness Relation</p>
+            </div>
+
+            <div class="text-[#13131399]">
+                <h1>Community</h1>
+                <p>Events</p>
+                <p>Blog</p>
+                <p>Podcast</p>
+                <p>Invite a friend</p>
+            </div>
+
+            <div class="text-[#13131399]">
+                <h1>Socials</h1>
+                <p>Discord</p>
+                <p>Instagram</p>
+                <p>Twitter</p>
+                <p>Facebook</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class=" w-[95%] h-[1px] bg-gray-200  mx-auto"></div>
+
+    <div class="  m-10 sm:flex flex-col-reverse md:flex flex-row-reverse justify-between">
+        <div class="my-2">
+            <span>©2022 MORENT. All rights reserved</span>
+        </div>
+
+        <div>
+            <span class="pr-6">Privacy & Policy</span>
+            <span>Terms & Condition</span>
+        </div>
+    </div>
+</body>
+</html>
